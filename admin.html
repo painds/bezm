@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Yönetici Paneli | Anestezi OSCE 2026</title>
+  <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/osce-modern.css">
+  <style>
+    .admin-wrap { padding-block: 36px; min-height: 75vh; }
+    .login-card { max-width: 420px; margin: 40px auto; }
+    .admin-topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 20px; }
+    .admin-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 22px; }
+    @media (max-width: 800px) { .admin-stats { grid-template-columns: repeat(2, 1fr); } }
+    .stat-tile { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+    .stat-tile span { font-size: 11.5px; font-weight: 700; color: var(--ink-muted); text-transform: uppercase; }
+    .stat-tile strong { display: block; font-family: var(--font-display); font-size: 32px; color: var(--bordo); line-height: 1.1; margin-top: 4px; }
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--border); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: var(--surface-soft); font-weight: 700; color: var(--ink); white-space: nowrap; }
+    .status-select { padding: 5px 8px; border-radius: 6px; border: 1px solid var(--border-strong); font: inherit; font-size: 12.5px; }
+    .admin-tabs { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+    .is-hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="main-header-bar page-width">
+      <a class="brand-mark" href="/">
+        <img src="assets/images/logo-bvu.png" alt="Bezmialem Vakıf Üniversitesi">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-eyebrow">Anestezi OSCE 2026</span>
+          <span class="brand-title">Güvenli Yönetici Paneli</span>
+        </span>
+      </a>
+      <a class="btn-primary-bordo" href="/" style="padding:8px 16px;font-size:13px;">Siteye Dön</a>
+    </div>
+  </header>
+
+  <main class="page-width admin-wrap">
+    <!-- LOGIN VIEW -->
+    <section id="loginView" class="card-surface login-card">
+      <h1 style="font-family:var(--font-display);font-size:28px;color:var(--bordo);margin:0 0 8px;">Yönetici Girişi</h1>
+      <p style="font-size:13px;color:var(--ink-muted);margin:0 0 18px;">
+        Başvuruları, mesajları ve güvenlik günlüklerini görüntülemek için oturum açın.
+      </p>
+      <form id="loginForm">
+        <div class="form-field" style="margin-bottom:12px;">
+          <label for="u_name">Kullanıcı Adı</label>
+          <input id="u_name" name="username" type="text" required autocomplete="username">
+        </div>
+        <div class="form-field" style="margin-bottom:16px;">
+          <label for="u_pass">Şifre</label>
+          <input id="u_pass" name="password" type="password" required autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn-primary-bordo" style="width:100%;">Giriş Yap</button>
+        <div id="loginAlert" class="form-alert" role="status"></div>
+      </form>
+    </section>
+
+    <!-- DASHBOARD VIEW -->
+    <section id="dashboardView" class="is-hidden">
+      <div class="admin-topbar">
+        <div>
+          <h1 style="font-family:var(--font-display);font-size:32px;margin:0;">Başvuru Yönetimi</h1>
+          <span id="adminUserLabel" style="font-size:13px;color:var(--ink-muted);"></span>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="/api/admin/export.csv" class="btn-primary-bordo" style="background:var(--teal-deep);">CSV İndir</a>
+          <button id="logoutBtn" type="button" class="btn-primary-bordo" style="background:#2a2623;">Çıkış Yap</button>
+        </div>
+      </div>
+
+      <div class="admin-stats">
+        <div class="stat-tile"><span>Toplam Başvuru</span><strong id="stTotal">0</strong></div>
+        <div class="stat-tile"><span>Asil (Kontenjan: 16)</span><strong id="stAsil">0</strong></div>
+        <div class="stat-tile"><span>Yedek (Kontenjan: 10)</span><strong id="stYedek">0</strong></div>
+        <div class="stat-tile"><span>İletişim Mesajı</span><strong id="stMsgs">0</strong></div>
+      </div>
+
+      <div class="admin-tabs">
+        <button type="button" class="day-tab is-active" data-panel="appsPanel">Başvurular</button>
+        <button type="button" class="day-tab" data-panel="msgsPanel">İletişim Mesajları</button>
+        <button type="button" class="day-tab" data-panel="auditPanel">Güvenlik Günlüğü</button>
+      </div>
+
+      <div id="appsPanel" class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Kod</th>
+              <th>Ad Soyad</th>
+              <th>Üniversite / MYO</th>
+              <th>Dönem</th>
+              <th>GANO</th>
+              <th>2209</th>
+              <th>İletişim</th>
+              <th>Durum</th>
+            </tr>
+          </thead>
+          <tbody id="appsTableBody"></tbody>
+        </table>
+      </div>
+
+      <div id="msgsPanel" class="table-wrap is-hidden">
+        <table>
+          <thead>
+            <tr>
+              <th>Tarih</th>
+              <th>Ad Soyad</th>
+              <th>E-posta</th>
+              <th>Konu</th>
+              <th>Mesaj</th>
+            </tr>
+          </thead>
+          <tbody id="msgsTableBody"></tbody>
+        </table>
+      </div>
+
+      <div id="auditPanel" class="table-wrap is-hidden">
+        <table>
+          <thead>
+            <tr>
+              <th>Zaman</th>
+              <th>Olay</th>
+              <th>Aktör</th>
+              <th>IP</th>
+              <th>Detay</th>
+            </tr>
+          </thead>
+          <tbody id="auditTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/admin-app.js" defer></script>
+</body>
+</html>

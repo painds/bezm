@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bezmialem Vakıf Üniversitesi - Simülasyon Destekli OSCE Eğitimi ile Ön Lisans Anestezi Öğrencilerinin Pratik Becerilerinin Ölçülmesi (02-05 Kasım 2026)">
+  <title>Simülasyon Destekli OSCE Eğitimi | Bezmialem Vakıf Üniversitesi</title>
+  <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/osce-modern.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="utility-bar page-width">
+      <div class="utility-contacts">
+        <a href="tel:+902125232288" aria-label="Bezmialem Vakıf Üniversitesi Telefon">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.97.38 1.91.72 2.8A2 2 0 0 1 9.6 7.7L8.48 8.82a16 16 0 0 0 6.7 6.7l1.12-1.12a2 2 0 0 1 2.18-.36c.89.34 1.83.59 2.8.72A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+90 (212) 523 22 88</span>
+        </a>
+        <a href="mailto:info@bezmialem.edu.tr" aria-label="Bezmialem Vakıf Üniversitesi E-posta">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-10 7L2 7"/>
+          </svg>
+          <span>info@bezmialem.edu.tr</span>
+        </a>
+      </div>
+      <div class="utility-links">
+        <span class="utility-badge">TÜBİTAK 2237-A • Bezmialem Vakıf Üniversitesi</span>
+        <a href="/admin.html">Yönetici Girişi</a>
+      </div>
+    </div>
+
+    <div class="main-header-bar page-width">
+      <a class="brand-mark" href="#anasayfa">
+        <img src="assets/images/logo-bvu.png" alt="Bezmialem Vakıf Üniversitesi">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-eyebrow">Anestezi OSCE 2026</span>
+          <span class="brand-title">Simülasyon Destekli Eğitim Programı</span>
+        </span>
+      </a>
+
+      <nav id="unitNav" class="unit-nav" aria-label="Ana menü">
+        <div class="nav-inline-links">
+          <a class="nav-link is-active" href="#anasayfa">Anasayfa</a>
+          <a class="nav-link" href="#amac">Amaç</a>
+          <a class="nav-link" href="#kapsam">Kapsam</a>
+          <a class="nav-link" href="#program">Program</a>
+          <a class="nav-link" href="#kurullar">Kurullar</a>
+          <a class="nav-link" href="#egitmenler">Eğitmenler</a>
+          <a class="nav-link nav-cta" href="#basvuru">Başvuru</a>
+        </div>
+        <button id="menuTrigger" type="button" class="menu-trigger" aria-label="Menüyü aç" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+        <div class="nav-menu-panel">
+          <a class="nav-link" href="#anasayfa">Anasayfa</a>
+          <a class="nav-link" href="#amac">Amaç</a>
+          <a class="nav-link" href="#kapsam">Kapsam</a>
+          <a class="nav-link" href="#program">Program</a>
+          <a class="nav-link" href="#kurullar">Kurullar</a>
+          <a class="nav-link" href="#egitmenler">Eğitmenler</a>
+          <a class="nav-link nav-cta" href="#basvuru">Başvuru / İletişim</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="anasayfa" class="home-hero page-width">
+      <canvas id="hero3dCanvas" aria-hidden="true"></canvas>
+
+      <div class="hero-copy">
+        <span class="hero-eyebrow">T.C. Bezmialem Vakıf Üniversitesi • TÜBİTAK 2237-A</span>
+        <h1>Simülasyon Destekli OSCE Eğitimi ile Ön Lisans Anestezi Öğrencilerinin Pratik Becerilerinin Ölçülmesi</h1>
+        <p class="hero-lead">
+          Türkiye’nin farklı illerindeki Sağlık Meslek Yüksekokulu 3. ve 4. dönem Anestezi Programı öğrencileri için
+          4 günlük uygulamalı, simülasyon tabanlı klinik yeterlilik ve OSCE hazırlık programı.
+        </p>
+
+        <div class="hero-meta-pills">
+          <span class="hero-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
+            </svg>
+            02 – 05 Kasım 2026
+          </span>
+          <span class="hero-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+            </svg>
+            Başlangıç: 08:30
+          </span>
+          <span class="hero-pill">İstanbul • Simülasyon Laboratuvarı</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn-hero-primary" href="#basvuru">
+            Hemen Başvur
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a class="btn-hero-secondary" href="#program">Programı İncele</a>
+        </div>
+      </div>
+
+      <div class="hero-3d-stage">
+        <div id="hero3dCard" class="hero-3d-card">
+          <div class="hero-3d-header">
+            <span class="hero-3d-tag">OSCE 2026 Özet</span>
+            <span class="hero-3d-pulse"><span class="pulse-dot"></span> Başvurular Açık</span>
+          </div>
+          <div class="hero-3d-stats">
+            <div class="hero-stat-box">
+              <div class="hero-stat-num">4 Gün</div>
+              <div class="hero-stat-label">Teorik + Pratik Eğitim</div>
+            </div>
+            <div class="hero-stat-box">
+              <div class="hero-stat-num">16 + 10</div>
+              <div class="hero-stat-label">Asil ve Yedek Kontenjan</div>
+            </div>
+            <div class="hero-stat-box">
+              <div class="hero-stat-num">3 İstasyon</div>
+              <div class="hero-stat-label">Simüle Hasta Uygulaması</div>
+            </div>
+            <div class="hero-stat-box">
+              <div class="hero-stat-num" id="liveAppCount">0</div>
+              <div class="hero-stat-label">Kayıtlı Başvuru</div>
+            </div>
+          </div>
+          <div class="hero-3d-footer">
+            <span>Konaklama, sabah ve öğle yemekleri ücretsizdir.</span>
+            <strong>%100 Burslu</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO STRIP -->
+    <section class="page-width event-info-strip" aria-label="Etkinlik Özeti">
+      <article class="event-info-card tilt-card">
+        <div class="event-info-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div>
+          <span class="event-info-label">HEDEF KİTLE</span>
+          <strong>3. ve 4. Dönem Öğrencileri</strong>
+          <p>Sağlık Meslek Yüksekokulu Anestezi Ön Lisans Programı</p>
+        </div>
+      </article>
+      <article class="event-info-card tilt-card">
+        <div class="event-info-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="event-info-label">EĞİTİM MODELİ</span>
+          <strong>Yapılandırılmış OSCE</strong>
+          <p>Ön test, simülasyon istasyonları, son test ve sertifika</p>
+        </div>
+      </article>
+      <article class="event-info-card tilt-card">
+        <div class="event-info-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </div>
+        <div>
+          <span class="event-info-label">AKADEMİK KADRO</span>
+          <strong>7 Uzman Eğitmen</strong>
+          <p>Farklı üniversitelerden alanın öncü akademisyenleri</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- AMAÇ -->
+    <section id="amac" class="content-section page-width">
+      <header class="section-header">
+        <div>
+          <span class="section-tag">PROJE HEDEFİ</span>
+          <h2 class="section-title">Amaç</h2>
+        </div>
+        <p class="section-sub">
+          OSCE yapısını tanıtmak, sınav kaygısını azaltmak ve öğrencilerin klinik becerilerinde nitelikli gelişim sağlamak.
+        </p>
+      </header>
+
+      <div class="card-surface">
+        <p style="margin:0;">
+          Bu proje, Türkiye’nin farklı illerinde eğitim gören Sağlık Meslek Yüksekokulu 3. ve 4. Dönem Anestezi Programı
+          öğrencilerine OSCE (Yapılandırılmış Objektif Klinik Sınav) yapısını tanıtmak, OSCE'nin eğitim ve değerlendirme süreçlerine katkısını
+          öğretmek ve öğrencilerin sınav kaygısını azaltarak klinik becerilerinde nitelikli gelişim sağlamayı hedeflemektedir.
+          Etkinliğin temel amacı, öğrencilerin aşağıdaki beş temel alanda yetkinlik kazanmalarını sağlamaktır:
+        </p>
+      </div>
+
+      <div class="competency-grid">
+        <article class="competency-card tilt-card">
+          <span class="competency-num">1</span>
+          <h3>Kritik Durum Yönetimi</h3>
+          <ul>
+            <li>Acil Müdahale Protokolleri</li>
+            <li>Hızlı Karar Verme</li>
+            <li>Ekipman Kullanımı</li>
+          </ul>
+        </article>
+        <article class="competency-card tilt-card">
+          <span class="competency-num">2</span>
+          <h3>Hasta Güvenliği</h3>
+          <ul>
+            <li>Enfeksiyon Kontrolü</li>
+            <li>Hata Önleme</li>
+            <li>Risk Yönetimi</li>
+          </ul>
+        </article>
+        <article class="competency-card tilt-card">
+          <span class="competency-num">3</span>
+          <h3>Etik Uygulama</h3>
+          <ul>
+            <li>Hasta Mahremiyeti</li>
+            <li>Adil ve Tarafsız Yaklaşım</li>
+          </ul>
+        </article>
+        <article class="competency-card tilt-card">
+          <span class="competency-num">4</span>
+          <h3>Ekip İletişim Becerileri</h3>
+          <ul>
+            <li>SBAR Tekniği</li>
+            <li>Çatışma Yönetimi</li>
+            <li>Disiplinlerarası Koordinasyon</li>
+          </ul>
+        </article>
+        <article class="competency-card tilt-card">
+          <span class="competency-num">5</span>
+          <h3>Teknik Yeterlilik</h3>
+          <ul>
+            <li>Temel Prosedürler</li>
+            <li>Cihaz Kullanımı</li>
+            <li>Farmakoloji Bilgisi</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- KAPSAM -->
+    <section id="kapsam" class="content-section page-width">
+      <header class="section-header">
+        <div>
+          <span class="section-tag">EĞİTİM İÇERİĞİ</span>
+          <h2 class="section-title">Kapsam</h2>
+        </div>
+        <p class="section-sub">
+          Simülasyon laboratuvarında ve küçük grup eğitim alanlarında teorik ve pratik uygulamaları birleştiren dört günlük yoğun program.
+        </p>
+      </header>
+
+      <div class="scope-grid">
+        <article class="scope-card tilt-card">
+          <span class="scope-badge">MODÜL 01</span>
+          <h3>Teorik Eğitim Modülleri</h3>
+          <ul>
+            <li>OSCE teorisi ve değerlendirme felsefesi hakkında eğitim</li>
+            <li>Klinik senaryo yazımı ve OSCE istasyonu tasarımı</li>
+            <li>Akılcı İlaç Kullanımı Prensipleri</li>
+            <li>Polifarmasi ve İlaç Etkileşimleri</li>
+          </ul>
+        </article>
+        <article class="scope-card tilt-card">
+          <span class="scope-badge">MODÜL 02</span>
+          <h3>Pratik Uygulamalar ve Vaka Çalışmaları</h3>
+          <ul>
+            <li>Simüle hasta eğitimi ve rol canlandırma teknikleri</li>
+            <li>Preoperatif anamnez ve havayolu muayenesi</li>
+            <li>Resüsitasyon ve yabancı cisim çıkarılması</li>
+            <li>Anestezi cihazı, kapnografi, O₂ ve CO₂ yönetimi</li>
+            <li>Hava embolisini tanıma ve acil müdahale</li>
+            <li>Teknik beceri istasyonları (IV kateter, cihaz kontrolü, entübasyon)</li>
+            <li>Anestezide Akılcı İlaç Kullanımı</li>
+          </ul>
+        </article>
+        <article class="scope-card tilt-card">
+          <span class="scope-badge">MODÜL 03</span>
+          <h3>Değerlendirme ve Geri Bildirim</h3>
+          <ul>
+            <li><strong>Ön Test ve Son Test:</strong> Bilgi düzeyini ölçmek amacıyla etkinlik öncesi ve sonrası testler uygulanması.</li>
+            <li><strong>Geri Bildirim Oturumları:</strong> Eğitmenlerden yapılandırılmış geri bildirim ve öz değerlendirme oturumları.</li>
+            <li><strong>Sertifika Töreni:</strong> Etkinliği başarıyla tamamlayan öğrencilere katılım sertifikalarının verilmesi.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROGRAM -->
+    <section id="program" class="content-section page-width">
+      <header class="section-header">
+        <div>
+          <span class="section-tag">DERS TAKVİMİ</span>
+          <h2 class="section-title">Program</h2>
+        </div>
+        <p class="section-sub">
+          Günlere göre ders saatleri, öğretim üyeleri ve detaylı içerikler. Detayları görmek için ders kartlarındaki butona tıklayın.
+        </p>
+      </header>
+
+      <div class="day-tabs" role="tablist" aria-label="Program günleri">
+        <button type="button" class="day-tab is-active" data-day="all" aria-selected="true">Tüm Günler (4 Gün)</button>
+        <button type="button" class="day-tab" data-day="1" aria-selected="false">1. Gün (10 Saat)</button>
+        <button type="button" class="day-tab" data-day="2" aria-selected="false">2. Gün (10 Saat)</button>
+        <button type="button" class="day-tab" data-day="3" aria-selected="false">3. Gün (10 Saat)</button>
+        <button type="button" class="day-tab" data-day="4" aria-selected="false">4. Gün (4 Saat)</button>
+      </div>
+
+      <div id="programGrid" class="program-grid">
+        <!-- 1. GÜN -->
+        <div class="day-column" data-day="1">
+          <div class="day-column-head">
+            <h3>1. GÜN</h3>
+            <span class="day-hours-pill">10 Ders Saati</span>
+          </div>
+          <article class="session-card">
+            <div class="session-time"><span>08:30 – 10:30</span><span>2 Saat</span></div>
+            <h4>İlk Test</h4>
+            <p class="session-meta">Prof. Dr. Gökçen Başaranoğlu</p>
+            <p class="session-desc">Öğrencilerin mevcut bilgi düzeylerini belirlemek amacıyla eğitim programının başında yapılan ilk testin uygulanması.</p>
+            <button type="button" class="detail-btn" data-course="IlkTest">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>10:45 – 12:15</span><span>2 Saat</span></div>
+            <h4>Preoperatif Anamnez Alma</h4>
+            <p class="session-meta">Prof. Dr. Gökçen Başaranoğlu</p>
+            <p class="session-desc">Cerrahi girişim öncesinde hastadan sistematik ve kapsamlı anamnez alınmasının önemi ve yöntemleri.</p>
+            <button type="button" class="detail-btn" data-course="PreoperatifAnamnez">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>13:00 – 15:00</span><span>2 Saat</span></div>
+            <h4>Havayolu Muayenesi</h4>
+            <p class="session-meta">Prof. Dr. Kerem Erkalp</p>
+            <p class="session-desc">Preoperatif dönemde havayolu değerlendirmesi yöntemleri ve zor havayolu öngörüsünde kullanılan kriterlerin öğrenilmesi.</p>
+            <button type="button" class="detail-btn" data-course="HavayoluMuayenesi">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>15:05 – 17:05</span><span>2 Saat</span></div>
+            <h4>Anestezi Cihazı</h4>
+            <p class="session-meta">Dr. Öğr. Üyesi Fatma Demircan</p>
+            <p class="session-desc">Anestezi cihazının temel bileşenleri, çalışma prensipleri ve güvenli kullanımının öğrenilmesi.</p>
+            <button type="button" class="detail-btn" data-course="AnesteziCihazi">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>17:10 – 19:10</span><span>2 Saat</span></div>
+            <h4>İstasyon 1</h4>
+            <p class="session-meta">Prof. Dr. Gökçen Başaranoğlu</p>
+            <p class="session-desc">Simüle edilmiş hasta eşliğinde günün değerlendirilmesi; klinik iletişim, anamnez alma ve temel muayene becerileri.</p>
+            <button type="button" class="detail-btn" data-course="Istasyon1">Detaylı Ders İçeriği</button>
+          </article>
+        </div>
+
+        <!-- 2. GÜN -->
+        <div class="day-column" data-day="2">
+          <div class="day-column-head">
+            <h3>2. GÜN</h3>
+            <span class="day-hours-pill">10 Ders Saati</span>
+          </div>
+          <article class="session-card">
+            <div class="session-time"><span>08:30 – 10:30</span><span>2 Saat</span></div>
+            <h4>Kapnografi</h4>
+            <p class="session-meta">Prof. Dr. Murat Haliloğlu</p>
+            <p class="session-desc">Kapnografinin temel prensipleri, klinik kullanımı ve solunumsal durumu izlemedeki rolünün öğrenilmesi.</p>
+            <button type="button" class="detail-btn" data-course="Kapnografi">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>10:35 – 12:35</span><span>2 Saat</span></div>
+            <h4>Hava Embolisi</h4>
+            <p class="session-meta">Prof. Dr. Kerem Erkalp</p>
+            <p class="session-desc">Hava embolisinin patofizyolojisi, klinik belirtileri, tanısı ve tedavi yaklaşımlarının öğrenilmesi.</p>
+            <button type="button" class="detail-btn" data-course="HavaEmbolisi">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>13:00 – 15:00</span><span>2 Saat</span></div>
+            <h4>Kardiyopulmoner Resüsitasyon</h4>
+            <p class="session-meta">Prof. Dr. Yeşim Abut</p>
+            <p class="session-desc">Kardiyopulmoner resüsitasyonun (CPR) temel ilkeleri, uygulama basamakları ve güncel kılavuzlara göre yönetimi.</p>
+            <button type="button" class="detail-btn" data-course="KardiyopulmonerResusitasyon">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>15:05 – 17:05</span><span>2 Saat</span></div>
+            <h4>Yabancı Cisim Aspirasyonu ve Çıkartılması</h4>
+            <p class="session-meta">Prof. Dr. Yeşim Abut</p>
+            <p class="session-desc">Yabancı cisim aspirasyonunun tanınması, acil müdahale basamakları ve uygun çıkarma yöntemlerinin öğrenilmesi.</p>
+            <button type="button" class="detail-btn" data-course="YabanciCisim">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>17:10 – 19:10</span><span>2 Saat</span></div>
+            <h4>İstasyon 2</h4>
+            <p class="session-meta">Prof. Dr. Gökçen Başaranoğlu</p>
+            <p class="session-desc">Simüle hasta eşliğinde kardiyopulmoner resüsitasyon (CPR) uygulamasının temel adımlarının pratik olarak öğrenilmesi.</p>
+            <button type="button" class="detail-btn" data-course="Istasyon2">Detaylı Ders İçeriği</button>
+          </article>
+        </div>
+
+        <!-- 3. GÜN -->
+        <div class="day-column" data-day="3">
+          <div class="day-column-head">
+            <h3>3. GÜN</h3>
+            <span class="day-hours-pill">10 Ders Saati</span>
+          </div>
+          <article class="session-card">
+            <div class="session-time"><span>08:30 – 10:30</span><span>2 Saat</span></div>
+            <h4>Oksijen ve Karbondioksit Gazlarının Önemi</h4>
+            <p class="session-meta">Dr. Öğr. Üyesi Bora Reşitoğlu</p>
+            <p class="session-desc">Oksijen ve karbondioksit gazlarının fizyolojik rolleri ile anestezi uygulamalarındaki klinik öneminin öğrenilmesi.</p>
+            <button type="button" class="detail-btn" data-course="OksijenKarbondioksit">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>10:35 – 12:35</span><span>2 Saat</span></div>
+            <h4>Objektif Yapılandırılmış Klinik Sınavı (OSCE)</h4>
+            <p class="session-meta">Prof. Dr. Gökçen Başaranoğlu</p>
+            <p class="session-desc">Objektif Yapılandırılmış Klinik Sınavının (OSCE) amacı, yapısı ve değerlendirme sürecinin öğrenilmesi.</p>
+            <button type="button" class="detail-btn" data-course="OSCETanim">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>13:00 – 15:00</span><span>2 Saat</span></div>
+            <h4>Anestezide Akılcı İlaç Kullanımı</h4>
+            <p class="session-meta">Öğr. Gör. Dr. Mesut Türkyılmaz</p>
+            <p class="session-desc">Anestezi pratiğinde akılcı ilaç kullanımının ilkeleri, klinik önemi ve hasta güvenliği üzerindeki etkileri.</p>
+            <button type="button" class="detail-btn" data-course="AkilciIlac">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>15:05 – 17:05</span><span>2 Saat</span></div>
+            <h4>İstasyon 3</h4>
+            <p class="session-meta">Prof. Dr. Gökçen Başaranoğlu</p>
+            <p class="session-desc">Simüle hasta senaryosu eşliğinde hipoksemi ve hiperkarbinin tanınması, ayırıcı tanısı ve uygun yaklaşım.</p>
+            <button type="button" class="detail-btn" data-course="Istasyon3">Detaylı Ders İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>17:10 – 19:10</span><span>2 Saat</span></div>
+            <h4>Son Test</h4>
+            <p class="session-meta">Prof. Dr. Gökçen Başaranoğlu</p>
+            <p class="session-desc">Ders süresince edinilen bilgi ve becerilerin değerlendirilmesine yönelik son test uygulamasının gerçekleştirilmesi.</p>
+            <button type="button" class="detail-btn" data-course="SonTest">Detaylı Ders İçeriği</button>
+          </article>
+        </div>
+
+        <!-- 4. GÜN -->
+        <div class="day-column" data-day="4">
+          <div class="day-column-head">
+            <h3>4. GÜN</h3>
+            <span class="day-hours-pill">4 Ders Saati</span>
+          </div>
+          <article class="session-card">
+            <div class="session-time"><span>08:30 – 10:30</span><span>2 Saat</span></div>
+            <h4>OSCE Sınavı ve Değerlendirilmesi</h4>
+            <p class="session-meta">Dr. Öğr. Üyesi Bora Reşitoğlu</p>
+            <p class="session-desc">Simülasyon istasyonlarında checklist ve global değerlendirme ölçeği ile uygulamalı sınav oturumu.</p>
+            <button type="button" class="detail-btn" data-course="OSCESinav">Detaylı Sınav İçeriği</button>
+          </article>
+          <article class="session-card">
+            <div class="session-time"><span>10:35 – 12:35</span><span>2 Saat</span></div>
+            <h4>OSCE Sınavı ve Değerlendirilmesi</h4>
+            <p class="session-meta">Prof. Dr. Fatma Yeşim Abut</p>
+            <p class="session-desc">Performans karnesi paylaşımı, geri bildirim oturumları ve kapanış sertifika töreni.</p>
+            <button type="button" class="detail-btn" data-course="OSCESinav2">Detaylı Sınav İçeriği</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KURULLAR -->
+    <section id="kurullar" class="content-section page-width">
+      <header class="section-header">
+        <div>
+          <span class="section-tag">ORGANİZASYON</span>
+          <h2 class="section-title">Kurullar</h2>
+        </div>
+        <p class="section-sub">Proje Yürütücüsü, Düzenleme Kurulu, Bilim Kurulu ve Eğitmen Kadrosu.</p>
+      </header>
+
+      <div class="committees-grid">
+        <article class="card-surface committee-card tilt-card">
+          <h3>Proje Yürütücüsü &amp; Düzenleme Kurulu</h3>
+          <ul>
+            <li><strong>Proje Yürütücüsü:</strong> Prof. Dr. Gökçen BAŞARANOĞLU – Bezmialem Vakıf Üniversitesi</li>
+            <li>Prof. Dr. Kerem ERKALP – İstanbul Üniversitesi Cerrahpaşa</li>
+            <li>Dr. Öğr. Üyesi Bora REŞİTOĞLU – Mersin Üniversitesi</li>
+            <li>Prof. Dr. Murat HALİLOĞLU – Medeniyet Üniversitesi</li>
+            <li>Öğr. Gör. Mesut TÜRKYILMAZ – Bezmialem Vakıf Üniversitesi</li>
+          </ul>
+        </article>
+        <article class="card-surface committee-card tilt-card">
+          <h3>Bilim Kurulu</h3>
+          <ul>
+            <li>Prof. Dr. Gökçen BAŞARANOĞLU – Bezmialem Vakıf Üniversitesi</li>
+            <li>Prof. Dr. Fatma Yeşim ABUT – Sağlık Bilimleri Üniversitesi</li>
+            <li>Dr. Öğr. Üyesi Fatma DEMİRCAN – Memorial Sağlık Grubu</li>
+            <li>Dr. Öğr. Üyesi Bora REŞİTOĞLU – Mersin Üniversitesi</li>
+            <li>Öğr. Gör. Mesut TÜRKYILMAZ – Bezmialem Vakıf Üniversitesi</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EĞİTMENLER -->
+    <section id="egitmenler" class="content-section page-width">
+      <header class="section-header">
+        <div>
+          <span class="section-tag">AKADEMİK KADRO</span>
+          <h2 class="section-title">Eğitmenler</h2>
+        </div>
+        <p class="section-sub">Anesteziyoloji, reanimasyon ve klinik farmakoloji alanlarında uzman öğretim üyeleri.</p>
+      </header>
+
+      <div class="faculty-grid">
+        <article class="card-surface faculty-card tilt-card">
+          <div class="faculty-head">
+            <img class="faculty-avatar" src="assets/images/gokcenbasaranoglu.png" alt="Prof. Dr. Gökçen Başaranoğlu" loading="lazy">
+            <div>
+              <h3>Prof. Dr. Gökçen BAŞARANOĞLU</h3>
+              <span class="faculty-role">Proje Yürütücüsü • Bezmialem Vakıf Üniversitesi</span>
+            </div>
+          </div>
+          <p class="faculty-bio">
+            Anesteziyoloji ve reanimasyon alanında uzmanlaşmış bir tıp doktorudur. 80'den fazla uluslararası ve ulusal yayını bulunan Başaranoğlu, WoS ve Scopus'ta 700'ü aşkın atıf ve 12 H-indeks değerine sahiptir. Perioperatif ağrı yönetimi, gebelikte anestezi uygulamaları ve hepatik steatozun anesteziyle ilişkisi konularında öncü çalışmalar yürütmüştür. 2015-2020 yılları arasında Bezmialem Vakıf Üniversitesi Yüksekokul Müdürlüğü görevini yürütmüş olup halen TÜBİTAK proje danışmanlığı yapmaktadır.
+          </p>
+        </article>
+
+        <article class="card-surface faculty-card tilt-card">
+          <div class="faculty-head">
+            <img class="faculty-avatar" src="assets/images/keremgokalp.jpg" alt="Prof. Dr. Kerem Erkalp" loading="lazy">
+            <div>
+              <h3>Prof. Dr. Kerem ERKALP</h3>
+              <span class="faculty-role">İstanbul Üniversitesi – Cerrahpaşa</span>
+            </div>
+          </div>
+          <p class="faculty-bio">
+            100'ün üzerinde uluslararası ve ulusal yayını bulunan Erkalp, WoS ve Scopus'ta 500'ü aşkın atıf ve 12 H-indeks değerine sahiptir. Halihazırda İstanbul Üniversitesi-Cerrahpaşa Kardiyoloji Enstitüsü Anesteziyoloji ve Reanimasyon Anabilim Dalı Başkanı ve Enstitü Müdürü olarak görev yapmaktadır. Kardiyovasküler anestezi, yoğun bakım ve ERAS protokolleri konularında uzmanlaşmış olup "Medikal Simülasyon" başlıklı kitabın editörlerindendir.
+          </p>
+        </article>
+
+        <article class="card-surface faculty-card tilt-card">
+          <div class="faculty-head">
+            <img class="faculty-avatar" src="assets/images/fatmayesim.png" alt="Prof. Dr. Fatma Yeşim Abut" loading="lazy">
+            <div>
+              <h3>Prof. Dr. Fatma Yeşim ABUT</h3>
+              <span class="faculty-role">Sağlık Bilimleri Üniversitesi</span>
+            </div>
+          </div>
+          <p class="faculty-bio">
+            İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi'nde tamamladığı uzmanlık eğitiminin ardından 2017'de doçent, 2021'de profesör unvanını almıştır. Halen Sağlık Bilimleri Üniversitesi Hamidiye Tıp Fakültesi Anesteziyoloji ve Reanimasyon Anabilim Dalı'nda öğretim üyesi olarak görev yapmaktadır. Postoperatif ağrı yönetimi, nöroanestezi ve medikal simülasyon eğitimleri konularında uzmanlaşmıştır.
+          </p>
+        </article>
+
+        <article class="card-surface faculty-card tilt-card">
+          <div class="faculty-head">
+            <img class="faculty-avatar" src="assets/images/murathaliloglu.jpg" alt="Prof. Dr. Murat Haliloğlu" loading="lazy">
+            <div>
+              <h3>Prof. Dr. Murat HALİLOĞLU</h3>
+              <span class="faculty-role">İstanbul Medeniyet Üniversitesi</span>
+            </div>
+          </div>
+          <p class="faculty-bio">
+            Anesteziyoloji, reanimasyon ve yoğun bakım alanlarında 40'ın üzerinde yayını bulunan Haliloğlu, 2016 Reinhard-Purschke Ödülü ve ASPA 2014 Birincilik Ödülü sahibidir. Geliştirdiği LUPPIS skorlama sistemi ventilatör ilişkili pnömoninin erken tanısında klinik kullanıma girmiştir. ECMO uygulamaları, kritik hasta beslenmesi ve toksikoloji konularında editörlük yaptığı 4 kitap bulunmaktadır.
+          </p>
+        </article>
+
+        <article class="card-surface faculty-card tilt-card">
+          <div class="faculty-head">
+            <img class="faculty-avatar" src="assets/images/fatmademircan.png" alt="Dr. Öğr. Üyesi Fatma Demircan" loading="lazy">
+            <div>
+              <h3>Dr. Öğr. Üyesi Fatma DEMİRCAN</h3>
+              <span class="faculty-role">Memorial Sağlık Grubu</span>
+            </div>
+          </div>
+          <p class="faculty-bio">
+            2008 yılında İstanbul Tıp Fakültesi'nden mezun olmuş, 2013 yılında aynı üniversitenin Anesteziyoloji ve Reanimasyon Anabilim Dalı'nda uzmanlık eğitimini tamamlamıştır. Bahçelievler Memorial Hastanesi'nde uzman doktor olarak görev yapan Demircan; peroperatif anestezi yönetimi ve tek akciğer ventilasyonunda oksijenasyon optimizasyonu alanlarında çalışmalar yürütmektedir.
+          </p>
+        </article>
+
+        <article class="card-surface faculty-card tilt-card">
+          <div class="faculty-head">
+            <img class="faculty-avatar" src="assets/images/boraresitoglu.jpg" alt="Dr. Öğr. Üyesi Bora Reşitoğlu" loading="lazy">
+            <div>
+              <h3>Dr. Öğr. Üyesi Bora REŞİTOĞLU</h3>
+              <span class="faculty-role">Mersin Üniversitesi</span>
+            </div>
+          </div>
+          <p class="faculty-bio">
+            Mersin Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu Tıbbi Hizmetler ve Teknikler Bölümü Anestezi Programı'nda görev yapmakta olup fizyoloji alanında doktora yapmıştır. Uluslararası ve ulusal 22 yayını, 4 projesi, 37 bildirisi ve 3 kitap bölümü bulunmaktadır.
+          </p>
+        </article>
+
+        <article class="card-surface faculty-card tilt-card">
+          <div class="faculty-head">
+            <img class="faculty-avatar" src="assets/images/mesutturkyilmaz.png" alt="Öğr. Gör. Mesut Türkyılmaz" loading="lazy">
+            <div>
+              <h3>Öğr. Gör. Dr. Mesut TÜRKYILMAZ</h3>
+              <span class="faculty-role">Bezmialem Vakıf Üniversitesi</span>
+            </div>
+          </div>
+          <p class="faculty-bio">
+            Tıbbi Farmakoloji ve Klinik Farmakoloji alanında uzmanlaşmış olup Bezmialem Vakıf Üniversitesi Sağlık Hizmetleri Meslek Yüksekokulu'nda Öğretim Görevlisi olarak görev yapmaktadır. SCI kapsamındaki dergilerde 10'dan fazla makalesi bulunmakta; Nencki Enstitüsü (Polonya) ve Ljubljana Üniversitesi'nde (Slovenya) moleküler nörobiyoloji eğitimleri almıştır.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- BAŞVURU & İLETİŞİM -->
+    <section id="basvuru" class="content-section page-width">
+      <header class="section-header">
+        <div>
+          <span class="section-tag">KATILIM &amp; İLETİŞİM</span>
+          <h2 class="section-title">Başvuru ve İletişim</h2>
+        </div>
+        <p class="section-sub">
+          Katılım şartlarını sağlayan öğrenciler güvenli başvuru formunu doldurarak anında başvuru kodu alabilir.
+        </p>
+      </header>
+
+      <div class="apply-layout">
+        <div class="card-surface">
+          <h3 style="font-family:var(--font-display);font-size:24px;color:var(--bordo);margin-top:0;">Katılım Şartları</h3>
+          <ul style="padding-left:18px;font-size:13.5px;margin-bottom:20px;">
+            <li>Katılımcı sayısı <strong>16 asil</strong> ve <strong>10 yedek</strong> kişi ile sınırlıdır.</li>
+            <li>Sağlık Meslek Yüksekokulu Anestezi Ön Lisans Programı 3. veya 4. dönem öğrencisi olmak.</li>
+            <li>Daha önce yapılandırılmış tarafsız klinik modülleri kullanılan benzer eğitimlere katılmamış olmak.</li>
+            <li>TÜBİTAK – Araştırmacı Bilgi Sistemi (ARBİS) veri tabanında kayıtlı olmak.</li>
+            <li>Daha önce TÜBİTAK 2237-A kapsamında desteklenen eğitime 5 kereden fazla katılmamış olmak.</li>
+            <li>Kontenjan aşımında farklı üniversitelerden eşit dağılım, GANO sıralaması ve TÜBİTAK 2209-A/B desteği önceliği uygulanır.</li>
+            <li>Eğitim boyunca konaklama, sabah ve öğle yemekleri ücretsiz karşılanacaktır.</li>
+          </ul>
+
+          <hr style="border:0;border-top:1px solid var(--border);margin:20px 0;">
+
+          <h3 style="font-family:var(--font-display);font-size:22px;color:var(--ink);margin-top:0;">Soru / İletişim Formu</h3>
+          <form id="contactForm" novalidate>
+            <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="c_name">Ad Soyad</label>
+                <input id="c_name" name="full_name" type="text" required minlength="3" maxlength="100" placeholder="Adınız Soyadınız">
+              </div>
+              <div class="form-field">
+                <label for="c_email">E-posta</label>
+                <input id="c_email" name="email" type="email" required maxlength="120" placeholder="ornek@universite.edu.tr">
+              </div>
+              <div class="form-field full">
+                <label for="c_subject">Konu</label>
+                <input id="c_subject" name="subject" type="text" required minlength="3" maxlength="140" placeholder="Soru başlığı">
+              </div>
+              <div class="form-field full">
+                <label for="c_msg">Mesajınız</label>
+                <textarea id="c_msg" name="message" rows="3" required minlength="10" maxlength="1500" placeholder="Sorunuzu yazınız..."></textarea>
+              </div>
+            </div>
+            <div style="margin-top:14px;">
+              <button type="submit" class="btn-primary-bordo">Mesaj Gönder</button>
+            </div>
+            <div id="contactAlert" class="form-alert" role="status"></div>
+          </form>
+        </div>
+
+        <div class="card-surface">
+          <h3 style="font-family:var(--font-display);font-size:26px;color:var(--bordo);margin-top:0;">Online Başvuru Formu</h3>
+          <form id="applicationForm" novalidate>
+            <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="a_name">Ad Soyad *</label>
+                <input id="a_name" name="full_name" type="text" required minlength="3" maxlength="100" placeholder="Ad Soyad">
+              </div>
+              <div class="form-field">
+                <label for="a_email">E-posta *</label>
+                <input id="a_email" name="email" type="email" required maxlength="120" placeholder="ogrenci@uni.edu.tr">
+              </div>
+              <div class="form-field">
+                <label for="a_phone">Telefon *</label>
+                <input id="a_phone" name="phone" type="tel" required maxlength="20" placeholder="05XX XXX XX XX">
+              </div>
+              <div class="form-field">
+                <label for="a_uni">Üniversite / MYO *</label>
+                <input id="a_uni" name="university" type="text" required minlength="3" maxlength="140" placeholder="Üniversite ve SHMYO">
+              </div>
+              <div class="form-field">
+                <label for="a_sem">Öğrenim Dönemi *</label>
+                <select id="a_sem" name="semester" required>
+                  <option value="">Seçiniz</option>
+                  <option value="3">3. Dönem (Anestezi Ön Lisans)</option>
+                  <option value="4">4. Dönem (Anestezi Ön Lisans)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="a_gano">GANO (0.00 – 4.00) *</label>
+                <input id="a_gano" name="gano" type="number" step="0.01" min="0" max="4" required placeholder="3.25">
+              </div>
+              <div class="form-field full">
+                <label for="a_prev">Daha önce katıldığınız TÜBİTAK 2237-A etkinlik sayısı</label>
+                <input id="a_prev" name="previous_2237a_count" type="number" min="0" max="5" value="0">
+              </div>
+              <div class="form-field full">
+                <label for="a_notes">Ek Notlar (Opsiyonel)</label>
+                <textarea id="a_notes" name="notes" rows="2" maxlength="600" placeholder="Varsa belirtmek istediğiniz ek bilgi..."></textarea>
+              </div>
+              <div class="form-field full">
+                <label class="check-field">
+                  <input type="checkbox" name="arbis_registered" required>
+                  <span>TÜBİTAK ARBİS veri tabanında aktif kaydım bulunmaktadır. *</span>
+                </label>
+              </div>
+              <div class="form-field full">
+                <label class="check-field">
+                  <input type="checkbox" name="tubitak_2209">
+                  <span>TÜBİTAK 2209-A veya 2209-B programından destek aldım.</span>
+                </label>
+              </div>
+              <div class="form-field full">
+                <label class="check-field">
+                  <input type="checkbox" name="kvkk_accepted" required>
+                  <span>Başvuru bilgilerimin etkinlik değerlendirme sürecinde kullanılmasını (KVKK) onaylıyorum. *</span>
+                </label>
+              </div>
+            </div>
+            <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <button type="submit" class="btn-primary-bordo">Başvuruyu Tamamla</button>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLScJkhmrHTYKnIycA6i60QIQ3OQhybY1_ude6Uy70IIzjopVDA/viewform?pli=1"
+                 target="_blank" rel="noopener noreferrer"
+                 style="font-size:13px;font-weight:600;color:var(--bordo);text-decoration:underline;">
+                Alternatif Google Form
+              </a>
+            </div>
+            <div id="applicationAlert" class="form-alert" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <div>
+        <strong>T.C. Bezmialem Vakıf Üniversitesi</strong> • Simülasyon Destekli Anestezi OSCE Eğitimi (2026)
+      </div>
+      <div class="footer-links">
+        <a href="#anasayfa">Yukarı Çık</a>
+        <a href="#program">Program</a>
+        <a href="#basvuru">Başvuru</a>
+        <a href="/admin.html">Yönetici Paneli</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modalOverlay" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-box-head">
+        <h3 id="modalTitle"></h3>
+        <button id="modalCloseBtn" type="button" class="modal-close-btn" aria-label="Kapat">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-box-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/osce-app.js" defer></script>
+</body>
+</html>

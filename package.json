@@ -1,0 +1,13 @@
+{
+  "name": "anesteziosce-bezmialem",
+  "version": "1.0.0",
+  "description": "Bezmialem Vakif Universitesi Anestezi OSCE 2026 - Hardened Web Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/security.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
